@@ -1,0 +1,7 @@
+541909 kadar satır var 
+Boş müşteri numarası: 135080
+İptal faturaları: 9288 
+Negatif miktar: 10624
+Fiyatı sıfır: 2515
+Fiyatı negatif: 2
+Boş ürün açıklaması: 1454
