@@ -75,3 +75,11 @@ G17. Bir yönetici olarak cironun iptaller düşülmüş hâlini ve iptalleri ay
 G18. Bir proje yöneticisi olarak Excel'deki ürün, müşteri ve stok verisinin ERP'ye eksiksiz aktarıldığını doğrulayabilmek istiyorum, böylece eski sistemden veri kaybetmeden geçeriz.
 Öncelik: Olmazsa olmaz
 İlgili: Veri kalite bulguları, veri göçü
+
+G19. Bir muhasebe çalışanı olarak satış faturasını sistemden müşteriye göndermek istiyorum, böylece faturayı ayrıca hazırlayıp e-postayla yollamam gerekmez.
+Öncelik: Olmalı
+İlgili: TO-BE satış diyagramı
+
+G20. Bir muhasebe çalışanı olarak tedarikçi faturasının ödemesini sistemde kaydetmek ve hangi tedarikçi faturasının ödendiğini görmek istiyorum, böylece borçlarımı takip ederim.
+Öncelik: Olmalı
+İlgili: TO-BE satın alma diyagramı
